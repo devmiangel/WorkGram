@@ -1,0 +1,111 @@
+/* Tokens de diseño. Definidos en "source of truth/diseno/". */
+:root {
+  color-scheme: light;
+
+  /* Marca y estados (paleta.md) */
+  --wg-primary: #3b5bdb;
+  --wg-primary-hover: #364fc7;
+  --wg-primary-subtle: #edf2ff;
+  --wg-on-primary: #ffffff;
+  --wg-success: #0ca678;
+  --wg-warning: #f08c00;
+  --wg-danger: #e03131;
+
+  /* Neutros (paleta.md) */
+  --wg-bg-canvas: #f8fafc;
+  --wg-bg-surface: #ffffff;
+  --wg-bg-muted: #f1f5f9;
+  --wg-border: #e2e8f0;
+  --wg-grid-dot: #cbd5e1;
+  --wg-text-primary: #0f172a;
+  --wg-text-secondary: #64748b;
+
+  /* Formas (formas-del-diagrama.md) */
+  --wg-shape-blue-fill: #e7f5ff;
+  --wg-shape-blue-stroke: #1c7ed6;
+  --wg-shape-neutral-fill: #ffffff;
+  --wg-shape-neutral-stroke: #334155;
+  --wg-shape-amber-fill: #fff9db;
+  --wg-shape-amber-stroke: #e67700;
+  --wg-shape-green-fill: #e6fcf5;
+  --wg-shape-green-stroke: #099268;
+  --wg-shape-violet-fill: #f3f0ff;
+  --wg-shape-violet-stroke: #6741d9;
+  --wg-shape-indigo-fill: #edf2ff;
+  --wg-shape-indigo-stroke: #3b5bdb;
+  --wg-shape-orange-fill: #fff4e6;
+  --wg-shape-orange-stroke: #d9480f;
+  --wg-shape-red-fill: #fff5f5;
+  --wg-shape-red-stroke: #c92a2a;
+
+  /* Espaciado, radios, elevación y movimiento (espaciado-y-forma.md) */
+  --wg-space-1: 4px;
+  --wg-space-2: 8px;
+  --wg-space-3: 12px;
+  --wg-space-4: 16px;
+  --wg-space-6: 24px;
+  --wg-space-8: 32px;
+  --wg-radius-sm: 6px;
+  --wg-radius-md: 8px;
+  --wg-radius-lg: 12px;
+  --wg-shadow-1: 0 1px 3px rgb(15 23 42 / 0.08);
+  --wg-shadow-2: 0 8px 24px rgb(15 23 42 / 0.12);
+  --wg-duration-fast: 120ms;
+  --wg-duration-base: 200ms;
+
+  /* Tipografía (tipografia.md) */
+  --wg-font-sans: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --wg-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --wg-text-xs: 12px;
+  --wg-text-sm: 13px;
+  --wg-text-md: 14px;
+  --wg-text-lg: 16px;
+  --wg-text-xl: 20px;
+  --wg-text-2xl: 24px;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --wg-primary: #748ffc;
+  --wg-primary-hover: #91a7ff;
+  --wg-primary-subtle: #1e2a4f;
+  --wg-on-primary: #0b1220;
+  --wg-success: #38d9a9;
+  --wg-warning: #ffc078;
+  --wg-danger: #ff8787;
+
+  --wg-bg-canvas: #0b1220;
+  --wg-bg-surface: #111827;
+  --wg-bg-muted: #1f2937;
+  --wg-border: #273244;
+  --wg-grid-dot: #273244;
+  --wg-text-primary: #e5e7eb;
+  --wg-text-secondary: #94a3b8;
+
+  --wg-shape-blue-fill: #0b2a44;
+  --wg-shape-blue-stroke: #74c0fc;
+  --wg-shape-neutral-fill: #111827;
+  --wg-shape-neutral-stroke: #cbd5e1;
+  --wg-shape-amber-fill: #3b2a05;
+  --wg-shape-amber-stroke: #ffd43b;
+  --wg-shape-green-fill: #0a2e24;
+  --wg-shape-green-stroke: #63e6be;
+  --wg-shape-violet-fill: #241b47;
+  --wg-shape-violet-stroke: #b197fc;
+  --wg-shape-indigo-fill: #1e2a4f;
+  --wg-shape-indigo-stroke: #91a7ff;
+  --wg-shape-orange-fill: #3d1f0a;
+  --wg-shape-orange-stroke: #ffa94d;
+  --wg-shape-red-fill: #3d1414;
+  --wg-shape-red-stroke: #ff8787;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

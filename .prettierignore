@@ -1,0 +1,9 @@
+dist
+coverage
+playwright-report
+test-results
+.wrangler
+package-lock.json
+public/fonts
+source of truth
+CLAUDE.md

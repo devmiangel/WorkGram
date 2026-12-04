@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@import './fonts.css';
+@import './tokens.css';
+
+/* Alias de Tailwind sobre los tokens --wg-* */
+@theme inline {
+  --color-primary: var(--wg-primary);
+  --color-primary-subtle: var(--wg-primary-subtle);
+  --color-canvas: var(--wg-bg-canvas);
+  --color-surface: var(--wg-bg-surface);
+  --color-muted: var(--wg-bg-muted);
+  --color-border: var(--wg-border);
+  --color-foreground: var(--wg-text-primary);
+  --color-secondary: var(--wg-text-secondary);
+  --font-sans: var(--wg-font-sans);
+  --font-mono: var(--wg-font-mono);
+  --text-xs: var(--wg-text-xs);
+  --text-sm: var(--wg-text-sm);
+  --text-md: var(--wg-text-md);
+  --text-lg: var(--wg-text-lg);
+  --text-xl: var(--wg-text-xl);
+  --text-2xl: var(--wg-text-2xl);
+}
+
+@layer base {
+  body {
+    background: var(--wg-bg-canvas);
+    color: var(--wg-text-primary);
+    font-family: var(--wg-font-sans);
+    font-size: var(--wg-text-md);
+    line-height: 1.4;
+  }
+}
